@@ -27,3 +27,38 @@ The user must swipe left to view the list of free app profiles. This step is req
 8. Scroll down
 
 The user may need to scroll down to view the desired profile. This step is only required if the desired profile is not on the screen.
+
+
+<!-- CTS Login part 3 of 3 -->
+
+9. Select Profile
+
+The user must select the profile containing the app or apps he wishes to use by tapping on the "Details" button. This step is required.
+
+10. Start Profile
+
+The user must start the selected profile by tapping on the "Start" button. This step is required and requires the network. This step will fail if the network is unavailable, if the software is unable to contact the server, or if the profile is unavailable.
+
+## Notice Verification Steps (optional)
+
+These steps are optional in the sense that they are not required unless login notices are downloaded in step 5. If, however, login notices are downloaded, these steps are required for each login notice. 
+
+11. Open notice
+
+When a login notice appears on the screen, the user must tap the "Open" button to open the body of the notice. This step is required for each notice that appears and requires the network. This step will fail if the network is unavailable or the software is unable to download the body of the notice. 
+
+12. Open PDF reader
+
+When the body of the notice opens, only a fraction of the first page of the notice is visible. If the notice is more than a few sentences long and the user wishes to view or read the entire notice, he will have to tap on the notice body in order to open the notice in the PDF reader.
+
+13. Close the PDF reader
+
+If the user has opened the notice in the PDF reader, he must close the PDF reader by tapping on the back button before he can verify that he has read the notice.
+
+14. Check the acknowledgment box
+
+The user must tap the acknowledgment check box to verify that he has read the notice. This step is required for each notice that appears.
+
+15. Confirm the notice
+
+The user must tap the "Confirm" button to complete the verification process. This step is required for each notice that appears.
