@@ -36,3 +36,25 @@ Having gained proficiency in using a digital device, a person must still gain li
 * Recover from common error scenarios
 
 <!-- extra line -->
+
+<!-- Digital Literacy part 2 of 2 -->
+
+## Application Literacy
+
+Having gained some proficiency in using a particular device and operating system, a person may begin to gain proficiency using particular applications or classes of applications. Digital Literacy of the type contemplated by the Digital Equity Act requires proficiency in, at a minimum, the following classes of applications:
+
+* Web Browser
+* Email
+* Chat or texting
+* Contacts
+* File Manager
+* Calendar
+* Text Editor
+* Word Processor
+* Spreadsheet
+* Presentation
+* PDF Reader
+* ePub Reader
+* Graphic Editor
+
+Having gained proficiency in all of these digital skills, a person can begin to apply their information skills to their digital applications and demonstrate digital literacy as contemplated by the Digital Equity Act.
