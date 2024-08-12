@@ -1,8 +1,4 @@
 
-https://github.com/DE4II/advocacy-tools/wiki/CTS-Missing-Content
--->
-
-
 # What Required Documents are Missing From CDCR's CTS?
 
 Many of the [contractually required documents](https://github.com/DE4II/advocacy-tools/wiki/CTS-Included-Documents) are not being made available on [CDCR](https://cdcr.ca.gov)'s [CTS](https://github.com/DE4II/advocacy-tools/wiki/CTS) [Electronic Repository](https://github.com/DE4II/advocacy-tools/wiki/CTS-Information-Services).
