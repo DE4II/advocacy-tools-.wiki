@@ -2,11 +2,6 @@
 https://github.com/DE4II/advocacy-tools/wiki/CTS-Missing-Content
 -->
 
-# What Required Documents are <!-- EDIT - REPLACE EXISTING Part 1 of 3
-https://github.com/DE4II/advocacy-tools/wiki/CTS-Missing-Content
--->
-
-Body:
 
 # What Required Documents are Missing From CDCR's CTS?
 
