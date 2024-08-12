@@ -1,4 +1,4 @@
-<!-- EDIT - REPLACE EXISTING Part 1 of 3
+
 https://github.com/DE4II/advocacy-tools/wiki/CTS-Missing-Content
 -->
 
