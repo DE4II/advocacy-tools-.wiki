@@ -15,3 +15,22 @@ Inmate publications are written by incarcerated individuals for incarcerated ind
 The two largest publications by CDCR incarcerated individuals are [The San Quentin News](https://sanquentinnews.com) and [The Mu1e Creek Post](https://www.ledger.news). These publications are well positioned as trusted messengers who can keep the department's incarcerated individuals informed about digital equity programs and services available to them.
 
 <!-- extra line -->
+<!-- 
+CDCR Trusted Messengers part 2 of 4
+-->
+
+## Inmate Advisory Councils
+
+Every CDCR prison has one or more Inmate Advisory Councils (IAC) composed of incarcerated individuals who represent subgroups of incarcerated individuals by communicating their interests and concerns to staff, administrators and the warden, advocating for their benefit, and sharing relevant information with the incarcerated individuals they serve.
+
+IACs are well positioned as trusted messengers to advocate for digital equity policies and procedures at the local level, share information about available digital equity services and programs with the incarcerated population, and coordinate these activities with other community-based organizations within their respective prisons.
+
+## Inmate Leisure Time Activity Groups
+
+Every CDCR prison hosts a variety of Inmate Leisure Time Activity Groups (ILTAGs). These groups are established to promote educational, social, cultural, and recreational interests of participating incarcerated individuals.
+
+ILTAGs are organized and led by incarcerated individuals and sponsored and supervised by a staff member. Many ILTAGs are associated with external organizations ( e.g., AA, NA, CGA). Some ILTAGs are organized as time-limited classes for delivering a particular rehabilitative curriculum, while others are organized as open-ended support groups for particular populations such as addicts, lifers, or veterans.
+
+ILTAGs are well positioned as trusted messengers to share information about available digital equity services and programs with their membership and to develop specialized digital equity services and programs for their members (e.g., by making their bylaws, curriculum, and supporting content available digitally and advocating for its inclusion on CDCR's [CTS](https://github.com/DE4II/advocacy-tools/wiki/CTS)).
+
+<!-- extra line -->
