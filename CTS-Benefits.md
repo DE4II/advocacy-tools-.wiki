@@ -36,3 +36,18 @@ Empirical evidence has shown that incarcerated individuals who maintain healthy 
 CTS-based communications services such as voice calls, video calls, texting, and sharing ecards, photos and video clips have the potential to increase the quantity and quality of incarcerated individuals' communications with their friends and family and therefore have the potential to reduce recidivism and increase the likelihood of success upon release.
 
 <!-- extra line -->
+<!--
+CTS Benefits part 3 of 3
+-->
+
+## Reduced Cost of Delivering Services
+
+Statutes, regulations, policies and procedures require custodial agencies to provide incarcerated individuals with a variety of services including healthcare, banking, commissary, education, counseling, legal, library, and information services. Many of these services require the dissemination of information to incarcerated individuals and/or communication between incarcerated individuals and various staff.
+
+CTS-based services have the potential to increase the efficiency of delivering these services while decreasing the fiscal and administrative cost by automating processes, streamlining communications, and reducing the need to produce and send paper copies of documents.
+
+## Increased Digital Literacy
+
+Digital literacy is required in order to be successful in nearly every sphere of modern life. Incarcerated individuals as a population suffer from low rates of digital literacy, which decreases their likelihood of success upon release. Formal, in-person digital literacy classes are costly and have limited reach.
+
+CTS-based services, content, and apps have the potential to increase digital literacy among incarcerated individuals both by delivering digital literacy content and services for independent study and by providing a platform upon which incarcerated individuals can practice digital skills.
