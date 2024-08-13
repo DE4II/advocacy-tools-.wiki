@@ -51,3 +51,16 @@ Every CDCR prison has one or more library. Each library has an Inmate Library Co
 Inmate Library Committees are well positioned as trusted messengers to advocate for local library-based digital equity services and programs such as adding digital content to CDCR's [CTS](https://github.com/DE4II/advocacy-tools/wiki/CTS).
 
 <!-- extra line -->
+<!--
+CDCR Trusted Messengers part 4 of 4
+-->
+
+## Inmate Peer Mentors
+
+CDCR maintains three peer mentor programs:
+
+- The `Peer Literacy Mentor Program` trains incarcerated tutors to assist incarcerated students, who are not enrolled in a formal education program, study for their GED.
+- The `Peer Support Specialist` program trains incarcerated individuals with lived experience navigating mental illness, substance use disorder, or medical issues to assist incarcerated individuals navigating similar issues.
+- The `Offender Mentor Certification Program` trains incarcerated mentors to assist incarcerated individuals taking substance abuse disorder and cognitive behavioral intervention programs.
+
+The incarcerated individuals participating in these mentor programs are well positioned as trusted messengers to share information about available digital equity services and programs with the incarcerated individuals they are charged with mentoring and advocating for local digital equity services and programs with their supervisors (e.g., by making support materials available on CDCR's [CTS](https://github.com/DE4II/advocacy-tools/wiki/CTS).
