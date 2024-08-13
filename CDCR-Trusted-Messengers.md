@@ -34,3 +34,20 @@ ILTAGs are organized and led by incarcerated individuals and sponsored and super
 ILTAGs are well positioned as trusted messengers to share information about available digital equity services and programs with their membership and to develop specialized digital equity services and programs for their members (e.g., by making their bylaws, curriculum, and supporting content available digitally and advocating for its inclusion on CDCR's [CTS](https://github.com/DE4II/advocacy-tools/wiki/CTS)).
 
 <!-- extra line -->
+<!--
+CDCR Trusted Messengers part 3 of 4
+-->
+
+## Educational Advisory Committees
+
+Every CDCR prison has an accredited adult school. The principal of each adult school is required to establish an Educational Advisory Committee, known as a Student Council, constituted of incarcerated students. These committees are designed as a means to establish and maintain positive relationships and two-way communications between incarcerated students and education staff and administration.
+
+Education Advisory Councils are well positioned as trusted messengers to share information about available digital equity services and programs with fellow incarcerated students and advocate for local digital equity services and programs with educational staff and administration (e.g., advocating for making curriculum, support materials, and independent study materials available on CDCR's [CTS](https://github.com/DE4II/advocacy-tools/wiki/CTS).
+
+## Inmate Library Committees
+
+Every CDCR prison has one or more library. Each library has an Inmate Library Committee composed of incarcerated individuals. Inmate Library Committees are designed to make suggestions about content to add to the libraries.
+
+Inmate Library Committees are well positioned as trusted messengers to advocate for local library-based digital equity services and programs such as adding digital content to CDCR's [CTS](https://github.com/DE4II/advocacy-tools/wiki/CTS).
+
+<!-- extra line -->
