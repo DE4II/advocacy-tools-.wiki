@@ -1,0 +1,8 @@
+<!-- EDIT REPLACE EXISTING
+https://github.com/DE4II/advocacy-tools/wiki/DE4II-California
+-->
+
+
+# DE4II in California
+
+* [WHAT OBJECTIVES FOR PROMOTING DIGITAL EQUITY AMONG INCARCERATED INDIVIDUALS ARE CONTAINED IN CALIFORNIA'S STATE DIGITAL EQUITY PLAN?](https://github.com/DE4II/advocacy-tools/wiki/CA-SDEP-Objectives/)
