@@ -66,3 +66,17 @@ This lack of content and applications constitutes the gravamen of the unique acc
 
 
 <!-- extra line -->
+<!-- Barriers part 5 of 7 to be ADDED -->
+
+### Affordability Barriers
+
+In the field of digital equity, affordability barriers typically refer to the inability to afford a broadband plan and/or digital device. Incarcerated individuals may face barriers to the affordability of digital devices, but, because they are not allowed to purchase their own broadband plans, they never face the inability to afford such a plan. On the other hand, incarcerated individuals face affordability barriers not faced by their non incarcerated counterparts.
+
+When custodial agencies enter into contracts with digital service providers, they must decide whether to require the service provider to make digital devices (e.g., wireless tablets) available to the entire incarcerated population or whether incarcerated individuals must purchase their own device. In the latter case, device affordability will be a prohibitive barrier to digital inclusion and literacy for some incarcerated individuals.
+
+Even in cases where an incarcerated individual is provided, or can afford, a digital device, she will face many barriers associated with affordability. Though incarcerated individuals are not charged a monthly broadband service fee, they are charged a variety of fees for services that are free to their non incarcerated counterparts.
+
+For example, some incarcerated individuals are charged per-minute usage fees anytime they are using their tablet, whether to play games, read public domain books, or check their account balance. Others are charged per-use or per-minute fees for normally free services such as texting and emaling or voice or video calls. Still others are charged monthly fees for otherwise free content such as news feeds and podcasts. 
+
+
+<!-- extra line -->
