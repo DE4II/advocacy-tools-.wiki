@@ -80,3 +80,14 @@ For example, some incarcerated individuals are charged per-minute usage fees any
 
 
 <!-- extra line -->
+<!-- Barriers part 6 of 7 to be ADDED -->
+
+### Awareness Barriers
+
+In the field of digital equity, awareness barriers typically refer to either a lack of awareness of plans for affordable digital devices or broadband or a lack of awareness of the benefits of digital inclusion and literacy. Affordability plans are not an Immediate concern in the custodial context, but the lack of awareness of the benefits of a digital device and broadband connectivity is. In fact, this barrier has multiple dimensions in the custodial context:
+
+* Lack of awareness of the social, health, economic, and employment benefits of broadband access to information
+* Lack of awareness of available content and information that meets informational needs while in prison, preparing for release, and upon release
+* Lack of awareness of the benefit of practicing digital skills while incarcerated that will be required for success upon release
+
+<!-- extra line -->
