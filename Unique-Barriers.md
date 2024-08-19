@@ -91,3 +91,16 @@ In the field of digital equity, awareness barriers typically refer to either a l
 * Lack of awareness of the benefit of practicing digital skills while incarcerated that will be required for success upon release
 
 <!-- extra line -->
+<!-- Barriers part 7 of 7 to be ADDED -->
+
+### Ability Barriers
+
+Many incarcerated individuals have no experience using digital technologies either because they could not afford afford them before their incarceration or because the digital technologies did not exist before their term of incarceration began. Others will have some digital experience before their incarceration, but will have fallen behind as technologies advanced while they served their sentence. In either case, the lack of digital knowledge and skills that results from this inexperience is a significant barrier to digital inclusion and literacy.
+
+Digital literacy consists of the skills required use digital technology to find, evaluate, organize, create, and communicate digital information. Incarcerated individuals may lack these high level skills and/or prerequisite skills, such as:
+
+* The skills required to use and manage a digital device, including the skills required to use a keyboard, mouse, touchscreen, and peripherals
+* The skills required to use a particular operating system, including the skills required to install applications, manage a file system, configure a device, and use the windowing system
+* The skills required to use applications such as web browsers, email clients, file managers, word processors, and calendar apps
+
+<!-- extra line -->
