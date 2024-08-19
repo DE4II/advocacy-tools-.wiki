@@ -28,3 +28,20 @@ Moreover, there exists no shared vocabulary with which to even discuss these iss
 Given these constraints, it is no wonder that community-led digital inclusion and literacy programs for incarcerated individuals are virtually nonexistent.
 
 <!-- extra line -->
+<!-- Barriers page 3 of  -->
+
+## Access, Affordability, Awareness, and Ability Barriers
+
+Like others suffering from digital inequity, incarcerated individuals encounter barriers associated with access, affordability, awareness, and ability. In the custodial context, however, ESE barriers take on unique forms.
+
+### Access Barriers
+
+In the field of digital equity, access barriers typically refer to the lack of broadband availability from commercial carriers to the individual's residence. Individuals who live in neighborhoods with no access to broadband via cable, telephone, microwave, cellular, or satellite might be said to be facing barriers to access. In the custodial context, however, whether a commercial carrier offers broadband service to the location of the prison or jail is only one small part of the access equation. The larger part pertains to whether the custodial agency allows e incarcerated individuals in its care to access such a connection at all, and if so, to what extent.
+
+Custodial agencies make broadband connectivity available to incarcerated individuals in two ways: via community anchor institutions and via personal devices.
+
+Community anchor institutions, in the custodial context, refers to institutional schools, vocation programs, employment programs, and libraries. Each of these program areas may make computers with broadband connections available to assigned incarcerated individuals, but access is necessarily limited in a variety of ways.
+
+Access to community digital devices and connectivity is limited to the small percentage of the incarcerated population assigned to the program. Those incarcerated individuals can only access e community devices while participating in the assigned program and at the assigned location (e.g., work or school.) Finally, the community devices only make some small set if applications and content available and assigned individuals are limited to using them for assigned purposes.
+
+<!-- extra line -->
