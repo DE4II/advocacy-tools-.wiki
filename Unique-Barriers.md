@@ -45,3 +45,24 @@ Community anchor institutions, in the custodial context, refers to institutional
 Access to community digital devices and connectivity is limited to the small percentage of the incarcerated population assigned to the program. Those incarcerated individuals can only access e community devices while participating in the assigned program and at the assigned location (e.g., work or school.) Finally, the community devices only make some small set if applications and content available and assigned individuals are limited to using them for assigned purposes.
 
 <!-- extra line -->
+<!-- Barriers part 4 of 7 to be ADDED
+https://github.com/DE4II/advocacy-tools/wiki/Unique-Barriers
+ -->
+
+Personal devices, which may be owned by the incarcerated individual, the custodial agency, or the vendor, may share some of these limitations. For example, laptops assigned to incarcerated students may be used only for specific purposes and only within Wi-Fi range of the school. Wireless tablets, which are provided by contract from a vendor/service provider, have the fewest limitations of the broadband enabled digital devices available in custodial contexts.
+
+Wireless tablets, for example, can generally be used while in the incarcerated individual's housing, allowing for more frequent and casual use. These devices are generally available to the entire incarcerated population, or at least the subset of the population that can afford them. Finally, the tablets can generally be uses for a greater variety of purposes such as leisure, entertainment, commumio, and self-directed research and learning.
+
+Unfortunately, the wireless tablets allowed to incarcerated individuals still suffer from the greatest limitation: lack of
+
+* Meaningful and engaging content and services that meet the information needs of incarcerated individuals and that is discoverable, navigable, and usable
+* Bug-free, full-featured applications with which to find, view, evaluate, organize, create, and communicate digital information
+
+This lack of content and applications constitutes the gravamen of the unique access barriers to digital inclusion and literacy among incarcerated individuals and consists of multiple dimensions:
+
+* Whether the content or application is available at all
+* Whether, if available, the content is difficult or impossible to find
+* Whether, if found, the content is difficult or impossible to use either because it is poorly designed or because the app used to view it contains bugs or lacks necessary features
+
+
+<!-- extra line -->
