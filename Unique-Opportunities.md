@@ -45,3 +45,18 @@ Access to digital devices and information alone cannot increase digital inclusio
 Because the digital devices available to incarcerated individuals contain a dearth of such content and apps, increasing the quantity and quality of such content and apps promises to be an effective and fruitful technique for increasing digital inclusion and literacy among incarcerated individuals.
 
 <!-- extra line -->
+<!-- Opportunities part 4 of -->
+
+In general, the content and apps available on the digital devices available to incarcerated individuals are created and/pre-approved NY a combination of the digital vendor/service provider and the custodial agency. The dearth of contents and apps available on these devices arises as a consequence of the convergence of the effort required to develop and/or vet content and apps and the lack of vendor and custodial agency resources and motivation to do so.
+
+Community efforts to develop and/or curate appropriate content and apps and advocate for their adoption by vendors, service providers, and custodial agencies have the potential to increase the digital inclusion and literacy of incarcerated individuals by increasing the quantity and quality of the content and apps available to them. Organizations and individuals can contribute to this effort in numerous ways, including be helping:
+
+* Create or adapt open educational resources or other content that meet the information needs of incarcerated individuals and are appropriate for their access and use
+* Design and develop or adapt open source mobile applications that are appropriate for use by incarcerated individuals and enable them to practice finding, evaluating, organizing, creating, and communicating digital information
+* Suggest and/or review digital content, services, and applications that meet the information and digital literacy needs of incarcerated individuals and are appropriate for their access and use
+* Create, curate, and/or maintain asset maps of digital content, services, and applications that meet the information and digital literacy needs of incarcerated individuals and are appropriate for their access and use
+* Create, develop, and/or maintain an online community and repository to facilitate these activities
+* Advocate for the adoption of asset maps by vendors, service providers, and custodial agencies
+
+
+<!-- extra line -->
