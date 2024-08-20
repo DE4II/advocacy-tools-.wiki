@@ -29,3 +29,19 @@ Interested organizations and individuals can contribute to a shared understandin
 
 
 <!-- extra line -->
+<!-- opportunities part 3 of
+https://github.com/DE4II/advocacy-tools/wiki/Unique-Opportunities
+ -->
+
+* Researching, investigating, and documenting the digital policies, regulations, and contracts of custodial agencies and/or the digital devices, connectivity, applications, content, and services available to incarcerated individuals in those custodial agencies
+* Designing, developing, implementing, or managing an online community for advocates, service providers, and other stakeholders to share and learn about the digital equity issues of incarcerated individuals
+* Participating in such a community by documenting, summarizing, and commenting on digital equity issues related to the custodial context
+* Raising awareness of such a community among like minded advocates, service providers and other stakeholders
+
+ ## Opportunities to Increase the Quantity and Quality of the Universe of Digital Content, Services, and Applications Available to Incarcerated Individuals
+
+Access to digital devices and information alone cannot increase digital inclusion and literacy or contribute to improved outcomes of incarcerated individuals. Realizing these benefits requires actual access to 1) a variety of trustworthy health, employment, economic, education, social, civic, and reentry content that meets the needs of incarcerated individuals and 2) bug-free, feature-rich applications that enable incarcerated individuals to find, evaluate, organize, create, and communicate information.
+
+Because the digital devices available to incarcerated individuals contain a dearth of such content and apps, increasing the quantity and quality of such content and apps promises to be an effective and fruitful technique for increasing digital inclusion and literacy among incarcerated individuals.
+
+<!-- extra line -->
