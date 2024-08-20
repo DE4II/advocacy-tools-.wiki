@@ -15,3 +15,17 @@ Opportunities for community organizations and individuals to impaxe the digital 
 
 
 <!-- extra line -->
+<!-- Opportunities part 2 of -->
+
+## Opportunities to Create a Shared Understanding and Raise Awareness of the Benefits, Barriers, Context, Opportunities, and Strategies Associated with the Digital Inclusion and Literacy of Incarcerated Individuals
+
+A  shared understanding of the benefits, barriers, context, opportunities, and strategies associated with the digital inclusion and literacy of incarcerated individuals will empower all stakeholders to make more informed and more fruitful decisions regarding the digital lives of incarcerated individuals.
+
+Device vendors and service providers will be empowered to make digital equity-aware decisions about the features, applications, content, and services to make available on their products. Custodial agencies will be empowered to make digital equity-aware decisions about the digital access policies, underlying their regulations, their decisions about allowable content, applications, and services, and their procurement decisions. State administering agencies will be empowered to develop SDEPs that include accurate descriptions of barriers to access faced by incarcerated individuals and better informed objectives and strategies for documenting and promoting digital inclusion and literacy among incarcerated individuals.
+
+Finally, a shared understanding will empower advocates, service providers, and other stakeholders to design, develop, and implement more effective digital inclusion and literacy programs or otherwise participate in the promotion of digital equity among incarcerated individuals.
+
+Interested organizations and individuals can contribute to a shared understanding of the digital equity issues related to incarcerated individuals by:
+
+
+<!-- extra line -->
