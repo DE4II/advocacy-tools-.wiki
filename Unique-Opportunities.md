@@ -80,3 +80,22 @@ As communication channels to incarcerated individuals, these in-reach programs a
 
 
 <!-- extra line -->
+<!-- Opportunities part 6 of 6
+ADD TO EXISTING
+-->
+
+## Opportunities to Advocate for Policies that Increase the Digital Inclusion and Literacy of Incarcerated Individuals
+
+None of these advocacy activities can effectively promote digital inclusion and literacy among incarcerated individuals without digital-equity-friendly policies, procedures, regulations, statutes, and contracts in place that ensure the availability of free or affordable, user-friendly digital devices that contain bug-free, feature-rich digital-literacy-enabling applications with access to discoverable, navigable, usable content and services that meet the information needs of Incarcerated individuals.
+
+Policy advocates can, therefore, contribute to the digital inclusion and literacy of Incarcerated individuals by engaging in the following policy advocacy activities:
+
+* Provide administering agency accurate, detailed information about the digital context of custodial agencies in order to inform the barriers, objectives, and strategies included in the State Digital Equity Plan
+* Provide custodial agencies with accurate, actionable information about the benefits, barriers, and strategies associated with the digital inclusion and literacy of incarcerated individuals
+* Encourage custodial agencies to adopt digital-equity-friendly policies, procedures, and regulations
+* Encourage custodial agencies to include digital-equity-friendly requirements in the competitive procurement of digital technologies and services for incarcerated individuals
+* Encourage custodial agencies to allow incarcerated individuals access to particular content, services, and applications or all content, services, and applications contained in asset maps
+* Encourage custodial agencies to adopt and implement digital navigator services
+* Sponsor or support digital-equity-friendly bills in state legislatures
+
+<!-- extra line -->
