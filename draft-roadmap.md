@@ -22,3 +22,11 @@ Unfortunately, [California's digital equity plan](https://github.com/DE4II/advoc
 
 
 <!-- extra line -->
+<!-- Roadmap part 3 of -->
+
+Moreover, while development and management of California's digital equity plan is the responsibility of the California Department of Technology (CDT), the burden of implementing the plan falls largely on individuals and community organizations who face their own barriers to designing and implementing programs for the digital inclusion and literacy of incarcerated individuals: a lack of shared understanding of the benefits, barriers, context, opportunities, and strategies related to digital equity in the custodial context.
+
+Fortunately, there are articulable opportunities to overcome each of these barriers: the inadequate digital equity plan, the lack of shared understanding of the issues concerning the digital equity of incarcerated individuals, and the low quantity and quality of digital content, services, and applications available to CDCR incarcerated individuals.
+
+
+<!-- extra line -->
