@@ -60,3 +60,23 @@ Community efforts to develop and/or curate appropriate content and apps and advo
 
 
 <!-- extra line -->
+<!-- Opportunities part 5 of 
+ADD TO EXISTING
+https://github.com/DE4II/advocacy-tools/wiki/Unique-Opportunities
+-->
+
+## Opportunities to Integrate Digital Navigator Services into Existing In-Reach Programs
+
+Digital inclusion activities aim to connect more people to more internet resources. Digital navigator programs help accomplish this goal by raising awareness of digital inclusion programs and resources and aiding in the process of accessing those programs and resources.
+
+Advocates and service providers sometimes offer in-reach programs that connect with incarcerated individuals where they live. Such programs may include sending newsletters into prisons, offering mail-based information or referral services, uploading digital content to digital services that are available to incarcerated individuals (e.g., Edovo), sponsoring self-help groups, or bringing group activities into prisons and jails.
+
+As communication channels to incarcerated individuals, these in-reach programs are perfect conduits for digital navigator services. Advocates and service providers can contribute to the digital inclusion and literacy of incarcerated individuals by integrating the following digital navigator services into their existing in-reach programs:
+
+* Raise awareness of affordable broadband plans and digital devices for those planning for release
+* Encourage digital engagement by raising awareness of the benefits of digital information while in prison and upon release
+* Raise awareness of available digital resources for education, healthcare, government services, civic and social engagement, employment, rehabilitation, and reentry
+* Make referrals to available digital skills training and/or provide digital literacy training materials
+
+
+<!-- extra line -->
