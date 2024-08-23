@@ -77,3 +77,27 @@ At present there is a shell of an [asset-maps](https://github.com/DE4II/asset-ma
 * Manage the asset-maps repository**
 
 <!-- extra line -->
+<!-- Roadmap part 6 of -->
+
+### GitHub oer4inmates repository
+
+At present there is a shell of an [oer4inmates](https://github.com/DE4II/oer4inmates) repository online. The repository currently contains no content.
+
+**There is a need for stakeholders to:
+
+* Suggest OER or other open content for adaptation to the custodial context
+* Adapt OER and other open content to the custodial context
+* Create new OER designed for the custodial context**
+
+### GitHub apps4inmates repository
+
+At present there is a shell of an [apps4inmates](https://github.com/DE4II/apps4inmates) repository online. The repository currently only contains open issues suggesting existing open source apps hosted on GitHub that could be adapted to the custodial context.
+
+**There is a need for stakeholders to:
+
+* Develop a standard for secure mobile applications in a custodial context
+* Document the standard for secure mobile applications in a custodial context
+* Clone existing apps and adapt them to the custodial context
+* Design, develop, and implement new apps designed specifically for the needs of incarcerated individuals
+
+<!-- extra line -->
