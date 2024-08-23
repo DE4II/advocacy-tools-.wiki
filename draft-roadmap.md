@@ -98,6 +98,6 @@ At present there is a shell of an [apps4inmates](https://github.com/DE4II/apps4i
 * Develop a standard for secure mobile applications in a custodial context
 * Document the standard for secure mobile applications in a custodial context
 * Clone existing apps and adapt them to the custodial context
-* Design, develop, and implement new apps designed specifically for the needs of incarcerated individuals
+* Design, develop, and implement new apps designed specifically for the needs of incarcerated individuals**
 
 <!-- extra line -->
