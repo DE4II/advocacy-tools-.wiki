@@ -101,3 +101,25 @@ At present there is a shell of an [apps4inmates](https://github.com/DE4II/apps4i
 * Design, develop, and implement new apps designed specifically for the needs of incarcerated individuals**
 
 <!-- extra line -->
+<!-- Roadmap part 7 of 8
+ADD TO EXISTING
+https://github.com/DE4II/advocacy-tools/wiki/draft-roadmap
+-->
+
+### CDCR CTS procurement
+
+The current contract between CDCR and GTL for the wireless tablets and services available to incarcerated individuals (CTS contract) is set to expire and CDCR, in coordination with CDT, is developing a new RFP for a new!CTS contract. While the previous RFP that led to the current contract contained some digital inclusion and literacy friendly requirements (e.g., word processor app), they were either removed from the RFP prior to execution of the contract, poorly implemented, or not implemented at all.
+
+As a result, the current tablets, in addition to lacking important content and apps, contain unnecessarily onerous features that discourage, rather than encourage and enable, digital inclusion and literacy activities by incarcerated individuals. Advocates, service providers, and other stakeholders have an opportunity to advocate for provisions in the new RFP that encourage and enable digital inclusion and literacy activities by incarcerated individuals including **provisions that:
+
+* Require access to word processor, presentation, spreadsheet, notes, and calendar apps (as was required in the previous RFP)
+* Require access to digital literacy enabling apps from asset maps
+* Require access to content and services from asset maps
+* Require document viewer apps with digital literacy enabling features such as highlighting, bookmarking, searching, and notes (as was required in the previous RFP)
+* Require unified web browser with access to white listed sites as bookmarks (as is implemented in college laptop program)
+* Require offline login (as is implemented in college laptop program)
+* Require offline access to previously accessed content
+* Require unified profile that does not require logout/in to switch apps**
+
+
+<!-- extra line -->
