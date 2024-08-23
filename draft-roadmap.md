@@ -123,3 +123,13 @@ As a result, the current tablets, in addition to lacking important content and a
 
 
 <!-- extra line -->
+<!-- roadmap part 8 of 8 -->
+
+## Opportunities to contribute to the adequacy of California's State Digital Equity Plan
+
+CDT has committed to refine the state's digital equity plan as it relates to incarcerated individuals in collaboration with advocacy organizations and to develop an asset map unique to incarcerated individuals. Stakeholders can contribute to a more adequate digital equity plan NY **leveraging this commitment to:
+
+* Advocate for CDT to consider the statements available on the advocacy-tools repository when refining the plan
+* Advocate for CDT to include the asset maps available on the asset-maps repository in their own asset maps for incarcerated individuals**
+
+<!-- end of post -->
