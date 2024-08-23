@@ -30,3 +30,23 @@ Fortunately, there are articulable opportunities to overcome each of these barri
 
 
 <!-- extra line -->
+<!-- Roadmap part 4 of 
+ADD TO EXISTING
+https://github.com/DE4II/advocacy-tools/wiki/draft-roadmap
+-->
+
+## Opportunities to contribute to a shared understanding of the issues related to digital equity of incarcerated individuals
+
+Stakeholders can contribute to a shared understanding of the issues related to digital equity of incarcerated individuals by:
+
+1. Developing definitive statements about the benefits, barriers, context, opportunities, and strategies associated with the digital equity of incarcerated individuals generally and as applied specific jurisdictions and custodial agencies
+2. Making the definitive statements available publicly
+3. Developing and managing an online community where stakeholders can read, comment on, and contribute to the definitive statements
+
+### GitHub advocacy-tools repository
+
+At present there are draft statements regarding the benefits, barriers, context, opportunities, and strategies associated with the digital inclusion and literacy of incarcerated individuals generally and in CDCR institutions specifically available online for public access and contribution at the [advocacy-tools](https://github.com/DE4II/advocacy-tools) repository.
+
+**There is a need for stakeholders to contribute to the statements, manage the online repository of statements, and raise awareness of the online repository of statements.**
+
+<!-- extra line -->
