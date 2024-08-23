@@ -50,3 +50,30 @@ At present there are draft statements regarding the benefits, barriers, context,
 **There is a need for stakeholders to contribute to the statements, manage the online repository of statements, and raise awareness of the online repository of statements.**
 
 <!-- extra line -->
+<!-- Roadmap part 5 of -->
+
+## Opportunities to contribute to the quantity and quality of digital content, services, and applications available to CDCR incarcerated individuals
+
+Public comments submitted during the development of California's digital equity plan suggested that the quantity and quality of digital content, services, and applications available to incarcerated individuals could be increased by:
+
+* Developing or adapting content or services to the custodial context that meet the information needs of incarcerated individuals
+* Developing or adapting applications appropriate to the custodial context that enable incarcerated individuals to find, evaluate, organize, create, and communicate digital information
+* Curating asset maps of new and existing content, services, and applications appropriate to the custodial context
+* Advocating for custodial agencies and service providers to make particular content, services, and applications or the contents of entire asset maps available to incarcerated individuals
+
+At present there are frameworks for online repositories to enable the design, development, implementation, and management of asset maps, content, and applications by stakeholders.
+
+### GitHub asset-maps repository
+
+At present there is a shell of an [asset-maps](https://github.com/DE4II/asset-maps) repository online. The repository currently only contains open issues suggesting asset maps that could be created by stakeholders.
+
+**There is a need for stakeholders to:
+
+* Design the asset map data structure
+* Document the asset map data structure
+* Import the lists of assets contained in the open issues to asset maps
+* Suggest and review content for new asset maps
+* Curate and manage asset maps
+* Manage the asset-maps repository**
+
+<!-- extra line -->
