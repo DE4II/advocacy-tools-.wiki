@@ -7,4 +7,4 @@ https://github.com/DE4II/advocacy-tools/wiki/_Footer
 [asset maps](https://github.com/DE4II/asset-maps/) | [apps4inmates](https://github.com/DE4II/apps4inmates/) | [oer4inmates](https://github.com/DE4II/oer4inmates/) | [dev tools](https://github.com/DE4II/dev-tools/)
 
 -----
-*©2024 DE4II CC-BY-SA*
+*©2024-2025 DE4II CC-BY-SA*
