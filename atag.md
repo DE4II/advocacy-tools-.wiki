@@ -1,4 +1,6 @@
 ATAG 2.0 Summary & Outline (Markdown)
+
+
 Summary
 The Authoring Tool Accessibility Guidelines (ATAG) 2.0 are divided into two parts:
 
