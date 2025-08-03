@@ -65,22 +65,3 @@ AA (Recommended)
 AAA (Optimal)
 
 Each success criterion is marked accordingly, and user agents can conform at a particular level based on their implementation scope.
-
-If you'd like me to retrieve the absolute latest version of the guidelines or a specific section (e.g., mobile accessibility or media players), I can retry with fresh web access.
-
-
-
-
-
-
-
-
-
-
-
-
-Tools
-
-
-
-ChatGPT can make mis
