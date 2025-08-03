@@ -10,7 +10,7 @@ Closed systems (kiosks, ATMs, etc.)
 
 This document does not introduce new requirements but adapts existing WCAG 2.1 criteria.
 
-# Descriptive Outline of WCAG2ICT  (Guidance on Applying WCAG to Non-Web ICT)
+# Outline of WCAG2ICT  (Guidance on Applying WCAG to Non-Web ICT)
 
 ## 1. Introduction
 - Purpose: Apply WCAG 2.1 to non-web ICT.
