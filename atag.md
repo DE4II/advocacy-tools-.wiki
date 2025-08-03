@@ -1,7 +1,5 @@
 
-# Authoring Tool Accessibility Guidelines (ATAG) 2.0
-
-## Summary
+# Summary of Authoring Tool Accessibility Guidelines (ATAG) 2.0
 
 ATAG 2.0 is divided into two main parts:
 
@@ -12,8 +10,7 @@ Part B – Support the production of accessible content: Ensures that the tool e
 Each part is composed of principles, guidelines, and success criteria, similar to WCAG (Web Content Accessibility Guidelines).
 
 
-## Outline
-
+# Descriptive Outline of Authoring Tool Accessibility Guidelines (ATAG) 2.0
 ## Part A: Make the authoring tool user interface accessible
 
 ### Principle A.1: Authoring tool user interfaces must follow applicable accessibility guidelines
