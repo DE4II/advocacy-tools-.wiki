@@ -8,7 +8,7 @@ UAAG complements other WAI guidelines:
 
 [ATAG (Authoring Tool Accessibility Guidelines)](https://www.w3.org/WAI/standards-guidelines/atag/)
 
-# Descriptive Outline of UAAG 2.0
+# Outline of UAAG 2.0
 ## 1. Principle A: Ensure that the user interface is perceivable
 A.1.1 Provide access to alternative content
 Ensure that text alternatives (e.g. captions, descriptions) are exposed to assistive technologies.
