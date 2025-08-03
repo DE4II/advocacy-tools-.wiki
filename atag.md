@@ -42,7 +42,7 @@ Each part is composed of principles, guidelines, and success criteria, similar t
 
 ---
 
-## 🔗 Additional Information
+##  Additional Information
 
 - **Conformance Levels**: A, AA, AAA (same as WCAG)
 - **Relation to WCAG**: ATAG complements WCAG; ATAG targets authoring tools, while WCAG targets web content.
