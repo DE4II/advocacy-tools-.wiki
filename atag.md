@@ -10,7 +10,7 @@ Part B – Support the production of accessible content: Ensures that the tool e
 Each part is composed of principles, guidelines, and success criteria, similar to WCAG (Web Content Accessibility Guidelines).
 
 
-# Descriptive Outline of Authoring Tool Accessibility Guidelines (ATAG) 2.0
+# Outline of Authoring Tool Accessibility Guidelines (ATAG) 2.0
 ## Part A: Make the authoring tool user interface accessible
 
 ### Principle A.1: Authoring tool user interfaces must follow applicable accessibility guidelines
