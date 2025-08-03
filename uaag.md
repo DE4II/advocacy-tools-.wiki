@@ -1,68 +1,86 @@
-# UAAG 2.0 Outline
+# Summary of UAAG 2.0 (User Agent Accessibility Guidelines)
 
-## 1. Ensure that the user interface is perceivable
-### 1.1 Provide access to alternative content
-- Support rendering of text equivalents for non-text content.
-- Ensure availability of captions and audio descriptions.
+The User Agent Accessibility Guidelines (UAAG) are developed by the W3C Web Accessibility Initiative (WAI). Their purpose is to ensure that web browsers, media players, and other "user agents" are accessible to people with disabilities. UAAG 2.0 focuses on making sure that user agents provide accessibility support for rendering, controlling, and interacting with content.
 
-### 1.2 Ensure user interface is perceivable
-- Provide configurable visual and auditory output.
-- Allow for customization of font size, colors, and contrast.
+UAAG complements other WAI guidelines:
 
----
+[WCAG (Web Content Accessibility Guidelines)](https://www.w3.org/WAI/standards-guidelines/wcag/)
 
-## 2. Ensure that the user interface is operable
-### 2.1 Support keyboard operation
-- Provide complete keyboard access to all functionalities.
-- Allow user to remap keyboard shortcuts.
+[ATAG (Authoring Tool Accessibility Guidelines)](https://www.w3.org/WAI/standards-guidelines/atag/)
 
-### 2.2 Allow user control of time limits
-- Provide pause/stop features for time-based media.
-- Allow user to extend time limits when needed.
+# Descriptive Outline of UAAG 2.0
+## 1. Principle A: Ensure that the user interface is perceivable
+A.1.1 Provide access to alternative content
+Ensure that text alternatives (e.g. captions, descriptions) are exposed to assistive technologies.
 
-### 2.3 Provide navigation mechanisms
-- Enable search, structured navigation, and bookmarks.
-- Support consistent navigation and orientation features.
+A.1.2 Make audio and video content perceivable
+Provide controls for captions, volume, and audio descriptions.
 
----
+A.1.3 Support adaptable presentation
+Allow users to adjust text size, colors, spacing, etc.
 
-## 3. Ensure that the user interface is understandable
-### 3.1 Help users avoid and correct mistakes
-- Provide undo and redo.
-- Offer clear feedback for actions and errors.
+## 2. Principle B: Ensure that the user interface is operable
+B.1.1 Ensure full keyboard access
+All functions must be accessible via the keyboard.
 
-### 3.2 Document the user interface
-- Provide accessible help and documentation.
-- Include keyboard shortcut references and user guides.
+B.1.2 Provide navigation aids
+Include features like structured headings and landmarks.
 
----
+B.1.3 Allow users to control time limits
+Users should be able to extend or disable timeouts when needed.
 
-## 4. Ensure content is robust and can be interpreted reliably
-### 4.1 Provide programmatic access to content
-- Expose content structure and semantics via platform accessibility APIs.
-- Ensure changes in content are communicated to assistive technologies.
+B.1.4 Provide consistent user interface
+Consistency across features improves usability and reduces confusion.
 
-### 4.2 Provide programmatic access to user interface
-- Make all UI elements accessible via APIs.
-- Support role, name, state, and value information for controls.
+## 3. Principle C: Ensure that the user interface is understandable
+C.1.1 Provide clear labels and instructions
+Buttons, links, and controls should have descriptive labels.
 
----
+C.1.2 Support user preferences for language and layout
+Maintain users' chosen settings throughout the session.
 
-## 5. Support accessibility APIs
-### 5.1 Implement standard APIs
-- Use platform-standard accessibility APIs.
-- Ensure accurate implementation of API mappings.
+## 4. Principle D: Ensure that the user interface is robust
+D.1.1 Support accessibility APIs
+Ensure compatibility with assistive technologies.
 
----
+D.1.2 Document accessibility features
+Provide clear help for users and developers about accessibility options.
 
-## 6. Conformance
-### 6.1 Levels of conformance
-- A (Minimum)
-- AA (Recommended)
-- AAA (Optimal)
+##  Supporting Documents
+UAAG is supported by:
 
-### 6.2 Conformance claims
-- How to document and publish claims
-- Optional: include supported AT, input methods, and configuration
+UAAG Reference (UAAG 2.0 Reference): Technical explanations.
 
----
+UAAG Implementing: Techniques and examples for meeting the guidelines.
+
+UAAG Glossary: Definitions of key terms.
+
+## Conformance
+UAAG 2.0 provides three levels of conformance:
+
+A (Minimum)
+
+AA (Recommended)
+
+AAA (Optimal)
+
+Each success criterion is marked accordingly, and user agents can conform at a particular level based on their implementation scope.
+
+If you'd like me to retrieve the absolute latest version of the guidelines or a specific section (e.g., mobile accessibility or media players), I can retry with fresh web access.
+
+
+
+
+
+
+
+
+
+
+
+
+Tools
+
+
+
+ChatGPT can make mis
