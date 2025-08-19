@@ -96,13 +96,14 @@ Below is a compact **template** followed by a **filled example** you can paste i
   "tags": ["reentry","money management","worksheets"],
   "content_warnings": []
 }
+```
 How this example helps discoverability: the automated_summary surfaces user benefit, the key_text_excerpt gives a quick read to test fit, the category/subject/reading_level act like facets, and keywords include custodial terms (e.g., “prison banking”) that match real user search language.
 
-Practical automation ideas for generating metadata and summaries
+##  Practical automation ideas for generating metadata and summaries
 
 Below is a robust, practical pipeline you can implement to auto-generate high-quality descriptions at scale. Keep human review in the loop for quality and safety.
 
-Ingest & normalize content
+###  Ingest & normalize content
 
 Inputs: video, audio, PDFs, slides.
 
@@ -112,23 +113,23 @@ Extractive summarization (fast, conservative)
 
 Pull the lead paragraph(s) and the most representative sentences (TextRank or similar) to create the key_text_excerpt. This preserves factual wording from the source.
 
-Abstractive summary / condensed synopsis
+### Abstractive summary / condensed synopsis
 
 Use a controlled LLM prompt to generate the automated_summary and the meta_description. Include length and style constraints (e.g., “2 sentences, ≤160 characters, audience: incarcerated learners”).
 
 Guardrail: flag any legal or medical content for mandatory human review before publishing.
 
-Keywords & synonym generation
+### Keywords & synonym generation
 
 Combine statistical (TF–IDF) + NLP keyword extractors (RAKE/YAKE) and a small synonym expansion model to produce 8–12 prioritized keywords. Map facility-specific phrases into keyword lists (e.g., “commissary budget” → “prison commissary”).
 
-Classification & faceting
+### Classification & faceting
 
 Use a lightweight classifier trained on existing labeled Edovo content to predict category, subject, reading_level, and content_type.
 
 Validate outputs against a controlled vocabulary.
 
-Human review & publishing
+### Human review & publishing
 
 Review auto-generated metadata for accuracy, appropriateness, and compliance.
 
