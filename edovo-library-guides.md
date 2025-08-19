@@ -1,6 +1,6 @@
 # Empowering Discovery: Why Edovo Should Partner with Incarcerated Authors to Publish SEO-Friendly Library Guides
 
-Edovo already delivers a huge amount of valuable educational and recreational content to incarcerated people, but many users struggle to find the pieces that matter to them. The platform’s current search limits — and the inability to link directly between items — make discovery hit-or-miss. The solution is straightforward and high-impact: create curated, search-optimized **library guides** and invite incarcerated people themselves to co-author them. These guides act as signposts, teach search strategies, and — when written by people with lived experience — dramatically increase relevance, trust, and long-term discoverability.
+Edovo already delivers a huge amount of valuable educational and recreational content to incarcerated people, but many users struggle to find the pieces that matter to them. The platform’s current search limits make discovery hit-or-miss. The solution is straightforward and high-impact: create curated, search-optimized **library guides** and invite incarcerated people themselves to co-author them. These guides act as signposts, teach search strategies, and — when written by people with lived experience — dramatically increase relevance, trust, and long-term discoverability.
 
 ---
 
