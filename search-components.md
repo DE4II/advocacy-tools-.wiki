@@ -28,8 +28,7 @@ For each component, we analyze its design considerations and the impact on four 
 The inverted index is a data structure that maps each term in the corpus vocabulary to the list of documents (and optionally term positions) in which it appears. It is the fundamental structure enabling sublinear-time retrieval of documents matching query terms.
 
 ### 2.2 Impact on Document Inclusion  
-The design of the index directly affects *recall*. If the index omits certain terms (e.g., stopword filtering) or uses aggressive stemming or lemmatization, relevant documents may not be retrieved. Furthermore, decisions on how to index structured content (e.g., metadata, anchor text, or headings) affect whether documents with relevant but non-body content are retrievable.
-
+The design of the index directly affects *recall*. If the index omits certain terms (e.g., stopword filtering) or uses aggressive stemming or lemmatization, relevant documents may not be retrieved. Furthermore, decisions on how to index structured content (e.g., metadata, anchor text, or headings) affect whether documents with relevant but non-body content are retrievable. Finally, if the full text of a document is not indexed, it becomes invisible when searching for many relevant terms contained in the text.
 ### 2.3 Impact on Filtering and Navigation  
 The index may be extended with auxiliary structures—such as field-specific term indexes, date indexes, or user-defined facets—that support dynamic filtering or faceted navigation. An index lacking these extensions limits the user’s ability to refine result sets post-query.
 
