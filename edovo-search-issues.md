@@ -134,9 +134,8 @@ The SERP uses a "load more" button that appends 10 results at a time.
 - Slows browsing for users seeking many results.  
 - Creates additional clicks and interrupts browsing flow.  
 
-**Recommendation:**  
-- Switch to **true infinite scrolling** with automatic loading.  
-- Alternatively, use **pagination** for predictable navigation.
+**Recommendation:**    
+- Use **pagination** for predictable navigation.
 
 ---
 
