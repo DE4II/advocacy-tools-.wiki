@@ -1,9 +1,4 @@
 # Enabling and Encouraging Digital Participation through Effective Application Design: A Case for Industry Standards in Incarcerated Settings
-
-**Author:** [Your Name]  
-**Discipline:** Computer Science, Human-Computer Interaction  
-**Date:** August 4, 2025
-
 ---
 
 ## Abstract
@@ -16,7 +11,7 @@ The Digital Equity Act recognizes digital literacy as a core enabler of improved
 
 Digital literacy, as defined in the Digital Equity Act, encompasses the ability to use digital applications to **find, evaluate, organize, create, and communicate digital information**. While this definition rightly emphasizes skills, it implicitly depends on the **availability and quality of the digital tools** used to develop those skills. Among the general population, these tools are nearly always **industry standard applications**: software designed and refined by teams with domain expertise in user experience (UX), human-computer interaction, accessibility, and iterative development.
 
-By contrast, many applications available to incarcerated individuals are **bespoke platforms** developed by Inmate Communication and Programming Services (IPCS) providers. These applications are often closed, poorly maintained, or non-standard in their interfaces and feature sets. As a result, they actively hinder rather than foster digital participation.
+By contrast, many applications available to incarcerated individuals are **bespoke platforms** developed by Incarcerated Persons Calling Services (IPCS) providers. These applications are often closed, poorly maintained, or non-standard in their interfaces and feature sets. As a result, they actively hinder rather than foster digital participation.
 
 This paper presents a technical and UX-focused argument for why applications must meet two core criteria to support digital literacy effectively.
 
