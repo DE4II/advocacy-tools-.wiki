@@ -77,7 +77,7 @@ To assess whether applications meet the above criteria, evaluators should look f
 | Interoperability | Ability to open/edit/save standard file types | .docx, .pdf, .xlsx support |
 | Usability | System Usability Score (SUS) | > 70 |
 | Stability | Crash rate per session | < 1% |
-| Accessibility | WCAG 2.1 compliance | AA level or above |
+| Accessibility | WCAG 2.2 compliance | AA level or above |
 
 ---
 
@@ -85,7 +85,7 @@ To assess whether applications meet the above criteria, evaluators should look f
 
 Policymakers and correctional administrators must hold IPCS providers to **minimum technical and usability standards** if digital equity is to be achieved. This may include:
 
-- Mandating the use of vetted, open-standard applications (e.g., LibreOffice, Moodle).
+- Mandating the use of vetted, open-standard applications (e.g., browsers, word processors, email clients).
 - Prohibiting custom software unless independently validated.
 - Requiring annual third-party UX audits.
 - Including incarcerated voices in application evaluation and feedback loops.
@@ -99,15 +99,4 @@ Without such accountability, incarcerated individuals will continue to be digita
 Applications that support digital literacy must do more than offer isolated features—they must function **within a recognizable, usable, and stable digital ecosystem**. The ability to "find, evaluate, organize, create, and communicate digital information" cannot be developed using unfamiliar, poorly designed tools. The two criteria outlined in this paper—**use of standard workflows** and **freedom from serious usability defects**—are not aspirational; they are **necessary preconditions** for achieving digital equity.
 
 If we fail to meet these standards in incarcerated settings, we reinforce a second-tier digital experience—one that perpetuates marginalization rather than empowerment.
-
----
-
-## References
-
-1. Nielsen, J. (1993). *Usability Engineering*. Morgan Kaufmann.  
-2. Norman, D. A. (2013). *The Design of Everyday Things*. Basic Books.  
-3. ISO 9241-210:2010. *Ergonomics of human-system interaction — Part 210: Human-centred design for interactive systems*.  
-4. World Wide Web Consortium (W3C). (2018). *Web Content Accessibility Guidelines (WCAG) 2.1*.  
-5. U.S. Department of Education. (2023). *Digital Equity Act Programs*.  
-6. Brooke, J. (1996). SUS: A "quick and dirty" usability scale.
 
