@@ -121,7 +121,8 @@ Users cannot sort by relevance, date, or popularity, nor can they filter by topi
 - All users must manually sift through all results regardless of relevance.
 
 **Recommendation:**    
-- Use pagination for predictable navigation.
+- Add sorting controls (e.g., relevance, date, alphabetical).
+- Implement filters/facets for metadata such as subject, publisher, content type, and difficulty.
 
 ---
 
