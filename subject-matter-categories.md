@@ -1,8 +1,5 @@
 # Ensuring Digital Equity for Incarcerated Individuals: Essential Subject Matter Categories for Compliance with the Digital Equity Act
 
-**Author**: Professor of Library and Information Science  
-**Date**: August 3, 2025  
-
 ## Abstract
 
 The *Digital Equity Act* mandates equitable access to high-speed digital content for incarcerated individuals and other disadvantaged populations, emphasizing self-sufficiency, participation, and collaboration. This paper identifies a minimum set of essential subject matter categories of digital content that must be available to incarcerated populations to fulfill the Act’s purposes—namely, workforce development, educational achievement, health maintenance, civic engagement, social inclusion, service access, and economic development. Drawing on the foundational goals of the Act, each content category is examined with respect to the specific knowledge and skills necessary for individuals to participate meaningfully in society upon release. The paper asserts that digital access to these categories is not merely beneficial but a statutory and ethical imperative in the pursuit of digital equity.
