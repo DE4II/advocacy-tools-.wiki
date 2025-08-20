@@ -120,9 +120,8 @@ Users cannot sort by relevance, date, or popularity, nor can they filter by topi
 - Users with specific needs (e.g., “newest vocational training material”) cannot efficiently narrow results.  
 - All users must manually sift through all results regardless of relevance.
 
-**Recommendation:**  
-- Add **sorting controls** (e.g., relevance, date, alphabetical).  
-- Implement **filters/facets** for metadata such as subject, content type, difficulty, and length.
+**Recommendation:**    
+- Use pagination for predictable navigation.
 
 ---
 
