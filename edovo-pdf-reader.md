@@ -18,7 +18,7 @@ Moreover, the page number navigation feature is difficult to find, which means m
 
 ## The Case for Feature-Rich PDF Readers in Correctional Education
 
-Adding well-considered features to the PDF reader will directly contribute to Edovo’s educational mission by making content more accessible and interactive.
+Adding [well-considered features](https://github.com/DE4II/advocacy-tools/wiki/pdf-reader-features/)the PDF reader will directly contribute to Edovo’s educational mission by making content more accessible and interactive.
 
 ### Search Functionality
 
@@ -40,9 +40,9 @@ Zooming in on text improves readability for users with visual impairments or tho
 
 Replacing the flat, obtrusive table of contents with an expandable, hierarchical sidebar that coexists alongside the reading pane would allow users to navigate intuitively without losing sight of the content. Additionally, more visible and intuitive page navigation controls will help users move through texts confidently.
 
-### Support for Hyperlinks and Multimedia
+### Support for Hyperlinks
 
-Many PDFs contain hyperlinks to external references or multimedia content. Supporting clickable links enhances the learning experience by connecting learners to broader resources and interactive content.
+Many PDFs contain hyperlinks to internal references or multimedia content. Supporting clickable links enhances the learning experience by connecting learners to related information, tables, and figures.
 
 ---
 
@@ -50,9 +50,7 @@ Many PDFs contain hyperlinks to external references or multimedia content. Suppo
 
 Instead of building from scratch, Edovo can leverage mature open source PDF readers that already incorporate these features. One notable option is **PDF.js**, a Mozilla-led project widely used in web applications. PDF.js supports zooming, search, annotations (through extensions), and flexible navigation panels. It is highly customizable, enabling Edovo to adapt the UI to its unique needs, such as designing a non-obtrusive, hierarchical table of contents.
 
-Another promising tool is **PDFTron WebViewer** (which offers a free tier), known for rich annotation capabilities, bookmarking, and advanced navigation features. While not fully open source, its robust API and extensive feature set may justify the cost or inspire custom development.
-
-By integrating one of these readers and customizing it for Edovo’s platform, developers can rapidly enhance usability and functionality, giving learners a more powerful and enjoyable reading experience.
+By integrating a reader and customizing it for Edovo’s platform, developers can rapidly enhance usability and functionality, giving learners a more powerful and enjoyable reading experience.
 
 ---
 
