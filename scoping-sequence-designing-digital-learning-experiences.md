@@ -48,3 +48,52 @@ Digital skills courses designed and developed primarily by incarcerated individu
 
 
 <!-- blank line -->
+
+### Module 3:  Course Description and Rationale
+
+**Scope**: Students will become familiar with the importance and components of course descriptions and rationales and will write a course description and rationale for their student project.
+
+**Objectives**: 
+
+- Explain the importance of writing an effective course description and rationale.
+- Describe the components of a course description including the content summary, instructional methods, course materials, an course length.
+- Describe the questions answered by a course rationale including what are the benefits for both students and sponsors, and why the course can actualize these benefits better than existing courses.
+- Write a course description and rationale for the student project.
+
+### Module 4: Learning Objectives
+
+**Scope**: Students will become familiar with writing short and long-form learning objectives using Bloom's Taxonomy and will write short and long-form objectives for their student project.
+
+**Objectives**:
+
+- Explain the importance of well-written learning objectives.
+- Compare and contrast Short-Form and Long-Form objectives. 
+- Compare and contrast Terminal Objectives and Enabling Objectives
+- Identify the four components of Long-Form Objectives (audience, behavior, condition, degree).
+- Identify the six levels of learning captured by Bloom's Taxonomy (knowledge, comprehension, application, analysis, synthesis, evaluation).
+- Write Short and Long-Form Objectives for the student project.
+
+
+<!-- blank line -->
+
+### Module 5: High Level Design Documents
+
+**Scope**: Students will become familiar with the components of informal scoping sequences and formal design plans and will write a scoping sequence and design plan for their student project. 
+
+**Objectives**:
+
+- Identify the components of a scoping sequence including the course description and rationale, the population profile, and the sequence of learning scopes and objectives. 
+- Identify the components of a design plan including the course rationale, population profile, course description, learning objectives, evaluation strategy, participant prerequisites, and deliverables.
+- Compare and contrast scoping sequences and design plans.
+- Write a scoping sequence and design plan for the student project.
+
+### Module 6: Low Level Design Documents
+
+**Scope**: Students will become familiar with the components of lesson plans as applied to the Edovo and Canvas Learning Management Systems and will write lesson plans for their student project.
+
+**Objectives**:
+
+- Describe the nine events of learning as applied to Learning Management Systems.
+- Compare and contrast the instructional components available on Edovo and Canvas LMS.
+- Compare and contrast the organization if Edovo and Canvas courses.
+- Write a lesson plan for each module of the student project.
