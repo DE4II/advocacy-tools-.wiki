@@ -104,6 +104,7 @@ Example Sample Learning Resource Collection
 
 
 Summary 
+
 The Learning Resource Collection Schema provides a consistent, structured way to group and describe educational content:
 
 Ensures standardized metadata for curation and sharing
